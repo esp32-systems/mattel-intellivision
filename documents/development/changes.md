@@ -6,7 +6,7 @@ Newest first.
 
 - **Thunder Castle plays.** It showed its title in one frame of three, and then nothing. The STIC's registers can be used for 2,900 cycles of each frame, and ours stopped at 2,000.
 - **Every CP1610 instruction** is compared with MAME's (`source/tests/traces/cputest.sh`).
-- **The pictures** of 197 cartridges are compared with MAME's.
+- **The pictures and sound** of 197 cartridges are compared with MAME's.
 
 ## 26th December 2026 : version 1.1
 

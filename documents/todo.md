@@ -1,5 +1,4 @@
 # To do
 
-- A test of every CP1610 instruction (`source/tests/traces/cputest.asm`), compared with MAME.
 - Pictures and sound compared with MAME's for a list of cartridges.
 - `makemaps.py` needs MAME's `intv.hsi`, which isn't on this PC now.

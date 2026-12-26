@@ -6,6 +6,7 @@ On 25th December 2026, when the shared parts were replaced, 228 cartridges were 
 
 That shows that nothing was changed, and not that each works. Most weren't looked at.
 
+- **The CP1610's instructions**, over a table of 17 values, with each flag set and clear : 182,788 steps, compared with MAME's on 26th December 2026. The registers and flags differ in two things only. MAME keeps the status word's four undefined bits after RSWD, and we give 0. After NEGR of 0 we set the carry, as a subtraction does, and MAME doesn't.
 - **Compared with MAME**, instruction by instruction : Brickout, Snafu, Space Battle, Q-bert, Safecracker and TRON Deadly Discs. Snafu was compared again on 25th December : 200 frames, no differences.
 - **The Song Player's** sound was the same as MAME's, but about twice as loud.
 - **B-17 Bomber, Bomb Squad and Space Spartans** : their speech was the same as jzIntv's, sample for sample. The owner heard B-17 Bomber speak on the board, on 20th December.

@@ -71,6 +71,7 @@ static uint64_t frameStart;                                                     
 static uint64_t frameCount;
 static int nextRow;                                                                 // Next row to fetch, 12 when done.
 static bool interruptRaised;
+static bool periodEnded;                                                            // Period 1 is over, in this frame.
 static int stackPointer;                                                            // Colour stack, 0-3.
 
 static uint8_t background[CH/2][CW];                                                // Background colours, by row.
@@ -116,7 +117,7 @@ void STICReset(uint64_t now) {
     displayRequested = displayOn = false;
     frameStart = now;frameCount = 0;
     nextRow = 12;
-    interruptRaised = false;
+    interruptRaised = false;periodEnded = true;
 }
 
 /**
@@ -414,6 +415,7 @@ static void _FinishFrame(void) {
  */
 uint64_t STICNextEvent(uint64_t now) {
     uint64_t t = now - frameStart;
+    if (t < STIC_INTERRUPT_END) return frameStart + STIC_INTERRUPT_END;
     if (t < STIC_VB1_END) return frameStart + STIC_VB1_END;
     if (displayOn && nextRow < 12) return frameStart + STIC_VB2_END + nextRow * STIC_ROW_CYCLES;
     return frameStart + STIC_FRAME_CYCLES;
@@ -436,11 +438,15 @@ int STICUpdate(uint64_t now) {
         nextRow = 12;
         CPUSetInterrupt(true);
         interruptRaised = true;
+        periodEnded = false;
     }
     uint64_t t = now - frameStart;
-    if (t >= STIC_VB1_END && interruptRaised) {                                     // End of period 1.
+    if (t >= STIC_INTERRUPT_END && interruptRaised) {
         interruptRaised = false;
         CPUSetInterrupt(false);
+    }
+    if (t >= STIC_VB1_END && !periodEnded) {                                        // End of period 1.
+        periodEnded = true;
         displayOn = displayRequested;
         if (displayOn) { nextRow = 0;_ClearBackground(); }
     }

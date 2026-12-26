@@ -32,7 +32,8 @@
 //      is fetched, the screen is black, and everything can be used all the frame.
 //
 #define STIC_FRAME_CYCLES   (14934)                                                 // 262 lines of 57 cycles
-#define STIC_VB1_END        (2000)                                                  // End of vertical blank period 1
+#define STIC_INTERRUPT_END  (2000)                                                  // The interrupt is asked for until then
+#define STIC_VB1_END        (2900)                                                  // End of vertical blank period 1
 #define STIC_VB2_END        (3790)                                                  // End of period 2 : the first row's fetch
 #define STIC_ROW_CYCLES     (912)                                                   // A row of cards : 16 lines
 #define STIC_ROW_STALL      (110)                                                   // The CPU stopped, fetching a row

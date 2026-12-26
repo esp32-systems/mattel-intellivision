@@ -17,7 +17,7 @@
 #
 import glob,os,shutil,subprocess,sys,tempfile
 
-REPOSITORY = "esp32-systems/intellivision"
+REPOSITORY = "esp32-systems/mattel-intellivision"
 NAME = "intv-board"
 
 def Esptool():

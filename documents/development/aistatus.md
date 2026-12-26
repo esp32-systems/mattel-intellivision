@@ -24,7 +24,7 @@ An emulator of Mattel's Intellivision, with the Intellivoice and the ECS's hardw
 
 - **The board is shared.** Never flash or run on it unless the owner says so for that time. `make compile` is always all right.
 - Build for the PC and the board, and run `tests.md`, before each commit.
-- **Commit at the end of each stage, and push it.** It is https://github.com/esp32-systems/intellivision. GitHub builds each push, and makes the releases : `github.md`, which says what to check first.
+- **Commit at the end of each stage, and push it.** It is https://github.com/esp32-systems/mattel-intellivision. GitHub builds each push, and makes the releases : `github.md`, which says what to check first.
 - `control.py` and the command line are kept in step.
 - Do only what is asked : no extra sections, design or follow-on work.
 - MAME and jzIntv are for reference and testing only. Their code isn't copied. (MAME's hash files are CC0 data.)

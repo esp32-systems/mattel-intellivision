@@ -21,7 +21,7 @@ build/intv -headless -storage disks -speed 0 -frames 900 -cart "disks/carts/astr
 ```
 
 2. Run the tests in `tests.md`. Only what is in `limits.md` may differ.
-3. When GitHub has built it, `python3 source/scripts/flash.py` puts its file on the board, if the owner says that the board can be used. Then the same, with `control.py` : `play`, `shot`, and `cores` for the speed, which should be all of a real one's.
+3. When GitHub has built it, `python3 source/scripts/flash.py` puts its file on the board, if the owner says that the board can be used. Then the same, with `control.py` : `try`, `shot`, and `cores` for the speed, which should be all of a real one's.
 
 If all that is right :
 

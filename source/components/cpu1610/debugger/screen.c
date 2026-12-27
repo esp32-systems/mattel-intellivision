@@ -96,6 +96,20 @@ static void _LowerCase(char *p) {
     }
 }
 
+static uint64_t frameStart = 0;                                                     // The cycle count when this frame began
+
+/**
+ * @brief      The machine calls this when each frame begins.
+ */
+void DBGNewFrame(void) { frameStart = cpu1610.cycles; }
+
+static void _Cycles(int col,int row) {                                              // Since then (a reset can put the count back)
+    char buffer[12];
+    const uint64_t now = cpu1610.cycles;
+    snprintf(buffer,sizeof(buffer),"%u",(unsigned)(now < frameStart ? now : now - frameStart));
+    _Text(col,row,buffer,DBG_DATA,DBG_BACKGROUND);
+}
+
 /**
  * @brief      Fill the grid with the debugger screen.
  */
@@ -132,7 +146,8 @@ void DBGDrawScreen(void) {
     _Text(REGISTERS,9,"F",DBG_ADDRESS,DBG_BACKGROUND);                               // The flags : a letter if set.
     _Text(REGISTERS + 3,9,buffer,DBG_DATA,DBG_BACKGROUND);
     if (cpu1610.intRequest) _Text(REGISTERS + 12,9,"INTERRUPT",DBG_HIGHLIGHT,DBG_BACKGROUND);
-    _Register(REGISTERS,10,"CY",(uint32_t)cpu1610.cycles,8);
+    _Text(REGISTERS,10,"CY",DBG_ADDRESS,DBG_BACKGROUND);
+    _Cycles(REGISTERS + 3,10);
     _Text(REGISTERS,11,"BP",DBG_ADDRESS,DBG_BACKGROUND);                             // The breakpoint, if there is one.
     if (dbg.breakpoint >= 0) _Hex(REGISTERS + 3,11,dbg.breakpoint,4,DBG_DATA,DBG_BACKGROUND);
     else _Text(REGISTERS + 3,11,"----",DBG_DATA,DBG_BACKGROUND);

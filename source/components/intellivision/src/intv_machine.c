@@ -339,6 +339,9 @@ static void _RunSlice(void) {
  * @return     false if there is no cartridge, so nothing ran.
  */
 bool INVRunFrame(bool draw) {
+    #ifdef CPU_DEBUGGER
+    DBGNewFrame();
+    #endif
     if (INVGetCartridge() == NULL) return false;
     const uint64_t start = COMClockMicroseconds();
     PROFILE_START();

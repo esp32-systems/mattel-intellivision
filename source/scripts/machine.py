@@ -28,7 +28,7 @@ PARTS = [("machine","the CPU, the STIC and the Intellivoice"),("video","drawing 
 REGISTERS = ["R{0}".format(i) for i in range(8)] + ["FLAGS"]
 REGISTER_ROW = 9
 FLAGS = ("FLAGS","SZOCID")
-START_DIRECTORY = "/carts"
+START_DIRECTORY = "/mattel-intellivision"
 
 DIRECTIONS = "n nne ne ene e ese se sse s ssw sw wsw w wnw nw nnw".split()      # The disc
 CONTROLS = dict(zip(DIRECTIONS,(0xFB,0xEB,0xE9,0xF9,0xFD,0xED,0xEC,0xFC,0xFE,0xEE,0xE6,0xF6,0xF7,0xE7,0xE3,0xF3)))

@@ -102,6 +102,6 @@ If the window lists ROMs instead of starting, those files are missing or are the
 
 ### Using programs
 
-Copy cartridges (`.int`, `.bin` or `.rom`) into a folder called `carts` on the SD card, or in the folder with the program. Press Print Screen, choose "Cartridge", and pick one.
+Copy cartridges (`.int`, `.bin` or `.rom`) into the `mattel-intellivision` folder on the SD card, or, on the PC, a folder called `carts` in the folder with the program. Press Print Screen, choose "Cartridge", and pick one.
 
 `usage.md` describes the menu, the keys and the other options.

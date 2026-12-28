@@ -133,3 +133,7 @@ control.py try game.int    copy a cartridge to the SD card, and put it in
 control.py joy ne+top:30   hold the disc and a button for 30 frames
 control.py shot            save the display, as shot.png
 ```
+
+## The launcher
+
+On a board with the launcher, which keeps several systems in its flash, **Shift-Pause goes to the launcher's menu**. The machine is stopped at once, as when the board is reset. Without the launcher it does nothing.

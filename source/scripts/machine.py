@@ -19,7 +19,7 @@ from control import *
 
 NAME = "the Intellivision"
 GREETING = "INTVCONTROL"
-ROMS = "intv"
+ROMS = "mattel-intellivision"
 HAS = "try sound regs joy menu"
 FRAME_RATE = 1e6 / 16688   # 59.92 frames a second
 PARTS = [("machine","the CPU, the STIC and the Intellivoice"),("video","drawing the lines that have changed"),

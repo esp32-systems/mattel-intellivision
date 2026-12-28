@@ -1,6 +1,6 @@
   -cart <file>     the cartridge : .int or .bin (its layout is found by its CRC), or .rom
   -load <file>     the same
-  -exec <file>     another Exec (8192 bytes), not /roms/intv/exec.bin
+  -exec <file>     another Exec (8192 bytes), not /roms/mattel-intellivision/exec.bin
   -skip            go past the title screen, without a key
   -noecs           no ECS hardware (its keyboard, second sound chip, 2K RAM and UART)
   -novoice         no Intellivoice

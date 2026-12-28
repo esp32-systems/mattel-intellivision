@@ -13,13 +13,13 @@
 #       python3 getroms.py <directory or .zip> [...]
 #
 #       The Exec, the GROM and the Intellivoice's ROM are looked for in what you have, and in zip files, by
-#       their SHA-256, whatever they are called. They are put in build/roms/intv with their right names, where
-#       the PC's emulator looks as well as in /roms/intv on its storage. "control.py roms" sends them from there
+#       their SHA-256, whatever they are called. They are put in build/roms/mattel-intellivision with their right names, where
+#       the PC's emulator looks as well as in /roms/mattel-intellivision on its storage. "control.py roms" sends them from there
 #       to the SD card. Nothing is downloaded : they are Mattel's. See documents/roms.md.
 #
 import hashlib,os,sys,zipfile
 
-TARGET = os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../build/roms/intv")
+TARGET = os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../build/roms/mattel-intellivision")
 ROMS = {                                                                        # Bytes, and SHA-256
     "exec.bin":(8192,"1aeb614856beba95463166daf09304b414d5617d3f37d221724b3337fc4b2722"),
     "grom.bin":(2048,"a80b6841182547d08635ad30a6af71441c4c9eed9391b3dd22feb30d8e50cc85"),

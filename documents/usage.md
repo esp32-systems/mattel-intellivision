@@ -93,7 +93,7 @@ The game stops while it is open. Up and down move, Return chooses, and left and 
 | Title screen | Shown, or skipped without a key being pressed. Changing it resets |
 | Speed | Normal, 2, 4 or 8 times, or turbo |
 
-The settings and the cartridge are kept in `intv.cfg` (in `/intv` on the board's SD card).
+The settings and the cartridge are kept in `intv.cfg` (in `/mattel-intellivision` on the board's SD card).
 
 ## The debugger
 

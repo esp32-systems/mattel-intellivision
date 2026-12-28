@@ -24,7 +24,7 @@
 #ifdef RUNTIME
 #define FILE_NAME       "/intv.cfg"
 #else
-#define FILE_NAME       "/intv/intv.cfg"                                            // The rest of the card is for other things.
+#define FILE_NAME       "/mattel-intellivision/intv.cfg"                                            // The rest of the card is for other things.
 #endif
 #define FILE_SIZE       (512)                                                       // The most that is read
 
@@ -78,7 +78,7 @@ bool SETSave(void) {
     for (int i = 0;i < SETTINGS;i++) size += snprintf(data + size,sizeof(data) - size,"%s %d\n",settings[i].name,settings[i].get());
     if (INVGetCartridge() != NULL) size += snprintf(data + size,sizeof(data) - size,"cart %s\n",INVGetCartridge());
     #ifndef RUNTIME
-    if (STGIsAvailable()) FSCreateDirectory("/intv");
+    if (STGIsAvailable()) FSCreateDirectory("/mattel-intellivision");
     #endif
     int32_t h = STGIsAvailable() ? FSOpenMode(FILE_NAME,FSMODE_WRITE | FSMODE_CREATE) : -1;
     if (h < 0) return false;

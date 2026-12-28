@@ -10,7 +10,7 @@
 # *******************************************************************************************
 # *******************************************************************************************
 #
-#           /roms/intv/             the ROMs, from build/roms/intv (getroms.py)
+#           /roms/mattel-intellivision/             the ROMs, from build/roms/mattel-intellivision (getroms.py)
 #           /carts/<a-c>/...        the cartridges in disks/carts, in folders of whole first letters (about 20 each)
 #
 #       sdcard.py show              print the layout
@@ -20,7 +20,7 @@
 import os,shutil,sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ROMS = os.path.join(ROOT,"build","roms","intv")
+ROMS = os.path.join(ROOT,"build","roms","mattel-intellivision")
 CARTS = os.path.join(ROOT,"disks","carts")
 TARGET = 20                                                                     # Cartridges in a folder,
 LIMIT = 40                                                                      # at most.
@@ -55,7 +55,7 @@ def Groups(names):
 
 def Layout():
     """[(path on the storage, file)]"""
-    out = [("roms/intv/" + f,os.path.join(ROMS,f)) for f in (sorted(os.listdir(ROMS)) if os.path.isdir(ROMS) else [])]
+    out = [("roms/mattel-intellivision/" + f,os.path.join(ROMS,f)) for f in (sorted(os.listdir(ROMS)) if os.path.isdir(ROMS) else [])]
     files = {}
     for base,_,names in os.walk(CARTS):
         files.update({ n:os.path.join(base,n) for n in names if os.path.splitext(n)[1].lower() in (".int",".bin",".rom") })

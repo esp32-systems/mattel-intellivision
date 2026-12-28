@@ -11,7 +11,7 @@
 //
 //      Runs a cartridge (.int, .bin or .rom) in real time, a frame every 1/59.92s. Scroll Lock stops it, in the
 //      debugger (the runtime's -debug starts it stopped), and Print Screen opens the menu. Its ROMs are read from
-//      /roms/intv on the storage first. With no cartridge, it starts with the list of them.
+//      /roms/mattel-intellivision on the storage first. With no cartridge, it starts with the list of them.
 //
 //      In the runtime, these options can be given too (help.txt) :
 //
@@ -87,7 +87,7 @@ static bool _SavePicture(void) {
  * @return     false if there is no hope of them.
  */
 static bool _LoadROMs(void) {
-    ROMLoadOptional("intv",&romFiles[ROM_VOICE]);                                   // (For all three to be the same, if it waits.)
+    ROMLoadOptional("mattel-intellivision",&romFiles[ROM_VOICE]);                                   // (For all three to be the same, if it waits.)
     ROMFILE needed[] = { romFiles[ROM_EXEC],romFiles[ROM_GROM],{ NULL,0,NULL } };
     uint8_t *other = NULL;
     if (execOption != NULL) {
@@ -99,9 +99,9 @@ static bool _LoadROMs(void) {
         needed[ROM_EXEC].data = other;
     }
     CTLSetWaiting(true);
-    if (!ROMLoad("intv",needed,CTLUpdate)) return false;
+    if (!ROMLoad("mattel-intellivision",needed,CTLUpdate)) return false;
     CTLSetWaiting(false);
-    if (!ROMLoadOptional("intv",&romFiles[ROM_VOICE])) LOG("There is no voice.bin : no Intellivoice");
+    if (!ROMLoadOptional("mattel-intellivision",&romFiles[ROM_VOICE])) LOG("There is no voice.bin : no Intellivoice");
     INVSetROMs(needed[ROM_EXEC].data,needed[ROM_GROM].data,romFiles[ROM_VOICE].data);
     ROMFree(&needed[ROM_EXEC]);ROMFree(&needed[ROM_GROM]);ROMFree(&romFiles[ROM_VOICE]);
     return true;

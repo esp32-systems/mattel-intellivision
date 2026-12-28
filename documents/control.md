@@ -24,7 +24,7 @@ Numbers are in hex (`$` or `0x` may go before them, `#` for decimal), but counts
 | `rm <file> ...` | delete files, or empty directories |
 | `mv <old> <new>` | rename a file |
 | `mkdir <dir>` | make a directory |
-| `roms [local dir]` | put the ROMs in /roms/intv (from build/roms/intv) |
+| `roms [local dir]` | put the ROMs in /roms/mattel-intellivision (from build/roms/mattel-intellivision) |
 
 ## Disks, tapes and cartridges
 

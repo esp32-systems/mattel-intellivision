@@ -8,7 +8,7 @@ The Intellivision needs its own two ROMs. The Intellivoice's is wanted for speec
 
 - If either of the first two is missing, the display says so, and it starts by itself when they are there.
 - Or send them from the PC to a board that is running, even one that is waiting for them : `python3 source/scripts/control.py roms`.
-- **On the PC** the "SD card" is the `-storage` directory, so it is `roms/mattel-intellivision/` in that. If they aren't there, `build/roms/mattel-intellivision/`, beside the program, is looked in. That is where `getroms.py` puts them.
+- **On the PC** the "SD card" is the `-storage` directory, so it is `mattel-intellivision/system/` in that. If they aren't there, `build/roms/mattel-intellivision/`, beside the program, is looked in. That is where `getroms.py` puts them.
 
 ## What they are
 

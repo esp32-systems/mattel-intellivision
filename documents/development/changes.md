@@ -4,7 +4,7 @@ Newest first.
 
 ## Not released yet
 
-- **Its directories on the SD card have the same name as the project** : `/intv` is now `/mattel-intellivision`, and `/roms/intv` is `/roms/mattel-intellivision`. Rename yours, or it won't find your files.
+- **On the SD card, everything is in `/mattel-intellivision`** : the ROMs in `/mattel-intellivision/system`, which were in `/roms`. It was `/intv` for the rest. Move yours, or it won't find them.
 
 ## 28th December 2026 : version 1.3
 

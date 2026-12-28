@@ -10,7 +10,7 @@
 # *******************************************************************************************
 # *******************************************************************************************
 #
-#           /roms/mattel-intellivision/             the ROMs, from build/roms/mattel-intellivision (getroms.py)
+#           /mattel-intellivision/system/             the ROMs, from build/roms/mattel-intellivision (getroms.py)
 #           /carts/<a-c>/...        the cartridges in disks/carts, in folders of whole first letters (about 20 each)
 #
 #       sdcard.py show              print the layout

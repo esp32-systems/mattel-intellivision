@@ -4,7 +4,7 @@ The Intellivision needs its own two ROMs. The Intellivoice's is wanted for speec
 
 ## Where they go
 
-**`/roms/mattel-intellivision/` on the SD card**, each as a file of its own, with the name it has below. Make the two directories, and put them there.
+**`/mattel-intellivision/system/` on the SD card**, each as a file of its own, with the name it has below. Make the two directories, and put them there.
 
 - If either of the first two is missing, the display says so, and it starts by itself when they are there.
 - Or send them from the PC to a board that is running, even one that is waiting for them : `python3 source/scripts/control.py roms`.

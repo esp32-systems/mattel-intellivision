@@ -11,7 +11,7 @@
 //
 //      Runs a cartridge (.int, .bin or .rom) in real time, a frame every 1/59.92s. Scroll Lock stops it, in the
 //      debugger (the runtime's -debug starts it stopped), and Print Screen opens the menu. Its ROMs are read from
-//      /mattel-intellivision/system on the storage first. With no cartridge, it starts with the list of them.
+//      /systems/roms/mattel-intellivision on the storage first. With no cartridge, it starts with the list of them.
 //
 //      In the runtime, these options can be given too (help.txt) :
 //

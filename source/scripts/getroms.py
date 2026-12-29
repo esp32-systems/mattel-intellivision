@@ -14,7 +14,7 @@
 #
 #       The Exec, the GROM and the Intellivoice's ROM are looked for in what you have, and in zip files, by
 #       their SHA-256, whatever they are called. They are put in build/roms/mattel-intellivision with their right names, where
-#       the PC's emulator looks as well as in /mattel-intellivision/system on its storage. "control.py roms" sends them from there
+#       the PC's emulator looks as well as in /systems/roms/mattel-intellivision on its storage. "control.py roms" sends them from there
 #       to the SD card. Nothing is downloaded : they are Mattel's. See documents/roms.md.
 #
 import hashlib,os,sys,zipfile

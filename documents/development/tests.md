@@ -2,7 +2,7 @@
 
 | Test | What it is against | Takes |
 | --- | --- | --- |
-| `python3 source/tests/screen/runtests.py` | 228 cartridges, 1,800 frames each : their memory, registers, cycles and display, as they were on 25th December 2026 | 6 seconds |
+| `python3 source/tests/screen/runtests.py` | 228 cartridges, 1,800 frames each : their memory, registers, cycles and display, as they were on 29th December 2026 (Thunder Castle's mend, `75caa0e`, altered 56) | 6 seconds |
 | `source/tests/traces/cputest.sh` | Every CP1610 instruction, against MAME's. It ends with the differences : only those in validation.md are expected | 20 seconds |
 | `source/tests/traces/batch.sh <cartridge>` | MAME, instruction by instruction, for 200 frames. MAME must be installed, and its ROMs in `documents/reference/roms/mame` | 10 seconds |
 | `python3 source/tests/writes/badwrites.py run all`, then `report` | Nothing : it makes `badwrites.md`. `zeromap.py` then makes `zero.md` | 6 seconds |

@@ -30,6 +30,7 @@ const struct { uint32_t crc;const char *layout; } cartMaps[] = {
     { 0x4CC46A04,"5000+2000 D000+2000" },                     // Championship Tennis (Mattel)
     { 0x515E1D7E,"5000+2000 9000+2000" },                     // Body Slam - Super Pro Wrestling (Intv Corp)
     { 0x5914220A,"5000+2000" },                               // Song Player - Nut Trep (PD)
+    { 0x5D97D666,"5000+1600 9000+2700 F000+0800" },           // Spirit v1.0, a demo. Not in MAME : from the addresses of its tunes, in its code
     { 0x5E3130E1,"5000+2000 9000+1000" },                     // Song Player - Copacabana (PD)
     { 0x5E6A8CD8,"4800+2000" },                               // Demon Attack (Imagic) [!]
     { 0x6802B191,"5000+2000 9000+2000" },                     // Deep Pockets - Super Pro Pool and Billiards (Realtime) [!]

@@ -2,6 +2,10 @@
 
 Newest first.
 
+## Since version 1.4
+
+- **Spirit v1.0 runs**, a demo. It is a `.bin` whose layout wasn't known.
+
 ## 28th December 2026 : version 1.4
 
 - **On the SD card, everything is in `/mattel-intellivision`** : the ROMs in `/mattel-intellivision/system`, which were in `/roms`. It was `/intv` for the rest. Move yours, or it won't find them.

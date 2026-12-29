@@ -41,6 +41,7 @@ EXTRA = {
     0xa12c27e1:("World Series Major League Baseball (2)","5000+2000 D000+2000 F000+1000 F000+1000p1 noecs"),
     0xce8fc699:("Game Factory","5000+2000 9000+2000 r8800+0800 noecs"),
     0xe5d1a8d2:("Number Jumble",DEFAULT + " noecs"),
+    0x5d97d666:("Spirit v1.0, a demo. Not in MAME : from the addresses of its tunes, in its code","5000+1600 9000+2700 F000+0800"),
 }
 
 def Segment(code):

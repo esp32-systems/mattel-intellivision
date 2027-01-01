@@ -24,7 +24,7 @@ A `.int` or `.bin` file doesn't say where it goes in memory, so its layout is fo
 
 | Key | Does |
 | --- | --- |
-| Print Screen, or F12 | The menu |
+| Print Screen | The menu |
 | Scroll Lock | The debugger |
 | Ctrl-Escape | Reset |
 | Ctrl-F12 | As fast as it will go, on or off |

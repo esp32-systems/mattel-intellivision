@@ -16,7 +16,7 @@ The ROMs have to be found first : see `roms.md`.
 
 ## Starting
 
-It starts with the cartridge that was in last time. If there is none, it shows the list of them. They are looked for in `/mattel-intellivision` on the SD card (`carts` in the PC's storage), in any folders you like : `source/scripts/sdcard.py` makes a tidy set, by letter.
+It starts with the cartridge that was in last time. If there is none, it shows the list of them. They are looked for in `/software/mattel-intellivision` on the SD card (`carts` in the PC's storage), in any folders you like : `source/scripts/sdcard.py` makes a tidy set, by letter.
 
 A `.int` or `.bin` file doesn't say where it goes in memory, so its layout is found by its CRC. One that isn't known goes where most do ($5000, $D000 and $F000), and may not work.
 
@@ -93,7 +93,7 @@ The game stops while it is open. Up and down move, Return chooses, and left and 
 | Title screen | Shown, or skipped without a key being pressed. Changing it resets |
 | Speed | Normal, 2, 4 or 8 times, or turbo |
 
-The settings and the cartridge are kept in `intv.cfg` (in `/mattel-intellivision` on the board's SD card).
+The settings and the cartridge are kept in `intv.cfg` (in `/software/mattel-intellivision` on the board's SD card).
 
 ## The debugger
 

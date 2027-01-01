@@ -91,7 +91,7 @@ static bool drawBox = true;                                                     
 #ifdef RUNTIME
 #define CARTRIDGES      "/carts"
 #else
-#define CARTRIDGES      "/mattel-intellivision"
+#define CARTRIDGES      "/software/mattel-intellivision"
 #endif
 
 /**
@@ -99,7 +99,7 @@ static bool drawBox = true;                                                     
  */
 static void _StartAtHome(void) {
     FSOBJECTINFO info;
-    if (strcmp(directory,"/") == 0 && FSStatus("/mattel-intellivision",&info) >= 0 && info.isDirectory) strcpy(directory,"/mattel-intellivision");
+    if (strcmp(directory,"/") == 0 && FSStatus("/software/mattel-intellivision",&info) >= 0 && info.isDirectory) strcpy(directory,"/software/mattel-intellivision");
 }
 
 // *******************************************************************************************

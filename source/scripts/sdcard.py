@@ -11,7 +11,7 @@
 # *******************************************************************************************
 #
 #           /systems/roms/mattel-intellivision/             the ROMs, from build/roms/mattel-intellivision (getroms.py)
-#           /mattel-intellivision/<a-c>/...        the cartridges in disks/carts, in folders of whole first letters (about 20 each)
+#           /software/mattel-intellivision/<a-c>/...        the cartridges in disks/carts, in folders of whole first letters (about 20 each)
 #
 #       sdcard.py show              print the layout
 #       sdcard.py local <dir>       make it in a directory (the runtime's -storage)
@@ -60,7 +60,7 @@ def Layout():
     for base,_,names in os.walk(CARTS):
         files.update({ n:os.path.join(base,n) for n in names if os.path.splitext(n)[1].lower() in (".int",".bin",".rom") })
     for folder,group in Groups(sorted(files)):
-        out += [("mattel-intellivision/{0}/{1}".format(folder,f),files[f]) for f in group]
+        out += [("software/mattel-intellivision/{0}/{1}".format(folder,f),files[f]) for f in group]
     return out
 
 def Main():

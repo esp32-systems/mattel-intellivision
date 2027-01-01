@@ -115,6 +115,8 @@ The settings and the cartridge are kept in `intv.cfg` (in `/software/mattel-inte
 
 | Option | |
 | --- | --- |
+| `<file>` | Start this file, from anywhere on the PC. It can be before or after the options |
+| `-start <file>` | Start one that is on the storage |
 | `-cart <file>` | The cartridge. `-load` is the same |
 | `-storage <directory>` | What it has as its SD card |
 | `-skip`, `-noecs`, `-novoice` | The menu's settings, for this time |

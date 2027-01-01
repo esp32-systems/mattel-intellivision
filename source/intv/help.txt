@@ -20,7 +20,7 @@ For tests :
 The left controller : 0-9, - Clear and = Enter are its keypad, WASD its disc (with Shift, Ctrl or Alt, one
 step clockwise), I the top button, M and K the lower left and right, J Enter ; or gamepad 1. The right
 one : gamepad 2. The keyboard is the ECS's too.
-Print Screen (or F12) the menu, Scroll Lock the debugger, Ctrl-F12 turbo, Ctrl-Escape reset.
+Ctrl-F11 the menu, Scroll Lock the debugger, Ctrl-F12 turbo, Ctrl-Escape reset.
 Files are on the storage, or the PC (a name that is a file in the current directory, or a
 full path).
 Example : intv -cart game.int

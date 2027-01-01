@@ -24,7 +24,7 @@ A `.int` or `.bin` file doesn't say where it goes in memory, so its layout is fo
 
 | Key | Does |
 | --- | --- |
-| Print Screen | The menu |
+| Ctrl-F11 | The menu |
 | Scroll Lock | The debugger |
 | Ctrl-Escape | Reset |
 | Ctrl-F12 | As fast as it will go, on or off |
@@ -82,7 +82,7 @@ Several controls held together are combined as the hardware combines them. As on
 
 ## The menu
 
-The game stops while it is open. Up and down move, Return chooses, and left and right change a setting. Escape or Print Screen closes it. Gamepad 1 works it too.
+The game stops while it is open. Up and down move, Return chooses, and left and right change a setting. Escape or Ctrl-F11 closes it. Gamepad 1 works it too.
 
 | Item | |
 | --- | --- |
@@ -127,7 +127,7 @@ The settings and the cartridge are kept in `intv.cfg` (in `/software/mattel-inte
 
 ## Controlling it from the PC
 
-`source/scripts/control.py` controls the emulator from a PC while it runs : the board, over its USB-C cable, or with `-r` the PC version, if that was started with `-control`. It copies files, starts programs, presses keys, takes pictures, reads and changes memory, and measures the speed. [control.md](control.md) has all its commands, as `-h` does.
+`source/scripts/control.py` controls the emulator from a PC while it runs : the board, over its USB-C cable, or with `-r` the PC version, if that was started with `-control`. In the Windows and Linux downloads it is beside the emulator, as `control.py`, and needs Python 3. It copies files, starts programs, presses keys, takes pictures, reads and changes memory, and measures the speed. [control.md](control.md) has all its commands, as `-h` does.
 
 ```
 control.py roms            put the ROMs on the SD card

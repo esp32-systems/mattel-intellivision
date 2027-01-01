@@ -10,7 +10,7 @@
 // *******************************************************************************************
 //
 //      Runs a cartridge (.int, .bin or .rom) in real time, a frame every 1/59.92s. Scroll Lock stops it, in the
-//      debugger (the runtime's -debug starts it stopped), and Print Screen opens the menu. Its ROMs are read from
+//      debugger (the runtime's -debug starts it stopped), and Ctrl-F11 opens the menu. Its ROMs are read from
 //      /systems/roms/mattel-intellivision on the storage first. With no cartridge, it starts with the list of them.
 //
 //      In the runtime, these options can be given too (help.txt) :
@@ -132,7 +132,7 @@ int MAINPROGRAM(void) {
     #ifdef CPU_DEBUGGER
     DBGSetIdle(CTLUpdate);                                                          // Commands work in the debugger too.
     #endif
-    LOG("Intellivision running : Print Screen the menu, Scroll Lock the debugger");
+    LOG("Intellivision running : Ctrl-F11 the menu, Scroll Lock the debugger");
     if (INVGetCartridge() == NULL && framesOption != 0) { LOG("There is no cartridge, so there are no frames to run");return 1; }
     if (INVGetCartridge() == NULL) MENOpenCartridges();
     while (COMAppRunning()) {

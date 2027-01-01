@@ -9,7 +9,7 @@ This is an emulator for the Mattel Intellivision, of 1979, with the Intellivoice
 | **Cartridges** | `.int`, `.bin` and `.rom`, from the SD card. |
 | **Speech** | The Intellivoice, if its ROM is there. |
 | **The ECS** | Its keyboard, second sound chip, RAM and page switching. Its ROM isn't used. |
-| **The menu (Print Screen)** | The cartridge, the ECS, the Intellivoice, the title screen and the speed. |
+| **The menu (Ctrl-F11)** | The cartridge, the ECS, the Intellivoice, the title screen and the speed. |
 | **The debugger (Scroll Lock)** | The registers, code disassembled, and memory. Step, step over, run to a breakpoint, reset. |
 
 ```

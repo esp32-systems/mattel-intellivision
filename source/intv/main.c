@@ -87,7 +87,7 @@ static bool _SavePicture(void) {
  * @return     false if there is no hope of them.
  */
 static bool _LoadROMs(void) {
-    ROMLoadOptional("mattel-intellivision",&romFiles[ROM_VOICE]);                                   // (For all three to be the same, if it waits.)
+    ROMTryAgain("mattel-intellivision",&romFiles[ROM_VOICE]);                                   // (For all three to be the same, if it waits.)
     ROMFILE needed[] = { romFiles[ROM_EXEC],romFiles[ROM_GROM],{ NULL,0,NULL } };
     uint8_t *other = NULL;
     if (execOption != NULL) {
@@ -101,7 +101,7 @@ static bool _LoadROMs(void) {
     CTLSetWaiting(true);
     if (!ROMLoad("mattel-intellivision",needed,CTLUpdate)) return false;
     CTLSetWaiting(false);
-    if (!ROMLoadOptional("mattel-intellivision",&romFiles[ROM_VOICE])) LOG("There is no voice.bin : no Intellivoice");
+    if (!ROMTryAgain("mattel-intellivision",&romFiles[ROM_VOICE])) LOG("There is no voice.bin : no Intellivoice");
     INVSetROMs(needed[ROM_EXEC].data,needed[ROM_GROM].data,romFiles[ROM_VOICE].data);
     ROMFree(&needed[ROM_EXEC]);ROMFree(&needed[ROM_GROM]);ROMFree(&romFiles[ROM_VOICE]);
     return true;
